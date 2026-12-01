@@ -20,7 +20,6 @@
 | Sala de Apagón | Al elegir un problema en Entrenar |
 | Ajustes (preferencia: tema oscuro/claro) | Menú hamburguesa |
 | Acerca de | Menú hamburguesa |
-d
 ## Estructura
 ```
 app/src/main/java/cortex/app/
